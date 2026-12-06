@@ -6,17 +6,19 @@ This is the source code for the https://slam.phil.hhu.de/ website.
 
 ### Linux (ubuntu-based distros) and WSL
 
-Install Hugo and the Golang
+Install Hugo **extended** 0.74.3 and Golang. The extended build is required: the
+standard build cannot compile the theme's SCSS and the build fails with a `TOCSS` error.
 
 ``` sh
 
-sudo apt install hugo=0.68.3
-sudo apt install golang=1.13.8
+wget https://github.com/gohugoio/hugo/releases/download/v0.74.3/hugo_extended_0.74.3_Linux-64bit.deb
+sudo dpkg -i hugo_extended_0.74.3_Linux-64bit.deb
+sudo apt install golang
 
 ```
 #### Run hugo server
 
-Check if Hugo is installed
+Check if Hugo is installed (the output should show `v0.74.3` and `/extended`)
 
 ```sh
 hugo version 
