@@ -70,7 +70,7 @@
     <h2 class="mb-4">{{ $groupName | markdownify }}</h2>
   </div>
 
-  <div class="d-flex flex-wrap justify-content-center"> <!-- Ensures items are centered and wrapped -->
+  <div class="col-12 d-flex flex-wrap justify-content-center"> <!-- Full row width so cards keep their size in small groups -->
     {{ range $query }}
     <div class="col-12 col-sm-auto people-person">
       {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
