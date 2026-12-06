@@ -31,10 +31,7 @@
     {{ range $query }}
     <div class="col-12 col-sm-auto people-person"> <!-- Maintains text-center for alignment -->
       {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
-      {{ $link := "" }}
-      {{ with site.GetPage (printf "/authors/%s" (path.Base (path.Split .Path).Dir)) }}
-        {{ $link = .RelPermalink }}
-      {{ end }}
+      {{ $link := .RelPermalink }}
       <div>
         {{ $src := "" }}
         {{ if site.Params.avatar.gravatar }}
@@ -75,10 +72,7 @@
     <div class="col-12 col-sm-auto people-person">
       {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
       <!-- Get link to user's profile page. -->
-      {{ $link := "" }}
-      {{ with site.GetPage (printf "/authors/%s" (path.Base (path.Split .Path).Dir)) }}
-        {{ $link = .RelPermalink }}
-      {{ end }}
+      {{ $link := .RelPermalink }}
       <div>
         {{ $src := "" }}
         {{ if site.Params.avatar.gravatar }}
