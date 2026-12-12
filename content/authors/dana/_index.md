@@ -30,7 +30,7 @@ social:
   link: "mailto:dana.serditova@anglistik.uni-freiburg.de"  # For a direct email link, use "mailto:test@example.org".
 - icon: linkedin
   icon_pack: fab
-  link: www.linkedin.com/in/dana-serditova
+  link: https://www.linkedin.com/in/dana-serditova
 
 
 
