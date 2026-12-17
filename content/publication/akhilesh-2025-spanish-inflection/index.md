@@ -19,4 +19,6 @@ links:
 - name: DOI
   url: https://doi.org/10.48550/arXiv.2410.21013
   
+- name: supplementary material
+  url: https://github.com/hhuslamlab/modeling_spanish_acl
 ---

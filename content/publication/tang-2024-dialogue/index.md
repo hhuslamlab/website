@@ -20,4 +20,6 @@ url_pdf: "papers/2024/TianGriffithPriceBoyerTang_2024_LinguisticAlignment_LAS.pd
 links:
 - name: DOI
   url: https://doi.org/10.1177/00238309241234565
+- name: supplementary material
+  url: https://doi.org/10.17605/OSF.IO/97SAK
 ---

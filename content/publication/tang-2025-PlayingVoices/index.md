@@ -18,4 +18,6 @@ links:
 - name: DOI
   url: https://doi.org/10.18653/v1/2025.findings-naacl.280
   
+- name: supplementary material
+  url: https://github.com/LiRem101/playing-with-voices
 ---

@@ -18,4 +18,6 @@ url_pdf: "papers/2024/HarrisUruaTang_2024_Lenition_Phonology.pdf"
 links:
 - name: DOI
   url: https://doi.org/10.1017/S095267572400006X
+- name: supplementary material
+  url: https://doi.org/10.17605/OSF.IO/MKT9G
 ---

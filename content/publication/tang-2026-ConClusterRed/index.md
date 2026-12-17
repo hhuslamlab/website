@@ -15,5 +15,7 @@ url_pdf: "papers/2026/MojaradTang_2026_Probing_Interspeech.pdf"
 links:
 - name: DOI
   url: https://doi.org/10.21437/Interspeech.2026-808
+- name: supplementary material
+  url: https://doi.org/10.17605/OSF.IO/FE2D7
 ---
 

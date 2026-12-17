@@ -15,4 +15,6 @@ url_pdf: "papers/2026/SerditovaTang_2026_ASRNewcastle_SpeechComm.pdf"
 links:
 - name: DOI
   url:  https://doi.org/10.1016/j.specom.2026.103494
+- name: supplementary material
+  url: https://osf.io/42n9r/
 ---

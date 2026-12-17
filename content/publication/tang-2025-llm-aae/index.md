@@ -22,4 +22,6 @@ links:
 - name: DOI
   url: https://doi.org/10.18653/v1/2025.findings-naacl.431
   
+- name: supplementary material
+  url: https://github.com/tang-kevin/AfricanAmericanEnglishTagger
 ---
