@@ -12,7 +12,7 @@ publication_types:
 - '9'
 abstract: 'Automatic Speech Recognition (ASR) systems struggle with regional dialects due to biased training which favours mainstream varieties. While previous research has identified racial, age, and gender biases in ASR, regional bias remains underexamined. This study investigates ASR performance on Newcastle English, a well-documented regional dialect known to be challenging for ASR. Atwo-stage analysis was conducted: first, a manual error analysis on a subsample identified key phonological, lexical, and morphosyntactic errors behind ASR  misrecognitions; second, a case study focused on the systematic analysis of ASR recognition of the regional pronouns “yous” and “wor”. Results show that ASR errors directly correlate with regional dialectal features, while social factors play a lesser role in ASR mismatches. We advocate for greater dialectal diversity in ASR training data and highlight the value of sociolinguistic analysis in diagnosing and addressing regional biases.'
 
-featured: true
+featured: false
 publication: '*Interspeech 2025*'
 url_pdf: "papers/2025/SerditovaTangSteffens_2025_ASRNewcastle_Interspeech.pdf"
 links:
