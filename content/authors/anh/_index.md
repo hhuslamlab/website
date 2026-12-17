@@ -45,7 +45,7 @@ email: ""
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Members
+- Alumni
 ---
 
 Anh Kim Nguyen is a graduate student from the General Linguistics department and works as research assistant at the SLaM lab. They have a Bachelor's degree in Modern Japanology and Linguistics from HHU. The topic of their Bachelor's thesis was Linguistic Instrumentalism of the English language in Japan.
