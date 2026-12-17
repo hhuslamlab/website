@@ -13,5 +13,8 @@ abstract: ''
 featured: false
 publication: '*The Journal of the Acoustical Society of America*'
 url_pdf: "papers/older_than_2020/TangBennett_2018_KaqchikelDurationPredictability_JASA.pdf"
+links:
+- name: DOI
+  url: https://doi.org/10.1121/1.5046095
 ---
 

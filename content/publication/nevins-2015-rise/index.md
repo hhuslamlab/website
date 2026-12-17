@@ -13,5 +13,8 @@ abstract: ''
 featured: false
 publication: '*Probus*'
 url_pdf: "papers/older_than_2020/NevinsRodriguesTang_2015_Morphome_probus.pdf"
+links:
+- name: DOI
+  url: https://doi.org/10.1515/probus-2015-0002
 ---
 

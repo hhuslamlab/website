@@ -15,5 +15,7 @@ url_pdf: "papers/2026/MerchantTang_2026_ParsTranslit_EACL.pdf"
 links:
 - name: supplementary material
   url: https://github.com/merchantrayyan/ParsTranslit/
+- name: DOI
+  url: https://doi.org/10.18653/v1/2026.findings-eacl.73
 ---
 

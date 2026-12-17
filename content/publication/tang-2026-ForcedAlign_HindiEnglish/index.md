@@ -13,5 +13,8 @@ abstract: 'Code-mixed speech poses unique challenges to forced alignment: expand
 featured: false
 publication: '*Interspeech 2026*'
 url_pdf: "papers/2026/PandeyGogoiTang_2026_ForcedAlign_Interspeech.pdf"
+links:
+- name: DOI
+  url: https://doi.org/10.21437/Interspeech.2026-2179
 ---
 

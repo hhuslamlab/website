@@ -13,5 +13,8 @@ abstract: 'Whether neural networks can serve as cognitive models of morphologica
 featured: false
 publication: '*Proceedings of the 15th Workshop on Cognitive Modeling and Computational Linguistics*'
 url_pdf: "papers/2026/KakoluRamaraoTangBaerHenney_2026_character_ELRA.pdf"
+links:
+- name: DOI
+  url: https://doi.org/10.63317/3ovkb8stpc2h
 ---
 
