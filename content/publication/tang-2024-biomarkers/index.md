@@ -14,7 +14,7 @@ abstract: 'Speech production is a complex process involving the coordination of 
 
 Nine Original Research articles were accepted in this Research Topic out of 17 submissions. With each paper having on average 5.2 authors, the interdisciplinary nature of this Research Topic is apparent. The nine articles cover seven broad types of disorders, including neurodegenerative diseases, neurodevelopmental disorders, cognitive impairments, psychological and emotional disorders, respiratory health, concussion and stuttering. To illustrate what the nine articles cover, a word cloud was generated showing the 200 most frequent words found in the abstracts of the articles.'
 
-featured: true
+featured: false
 publication: '*Frontiers in Psychology*'
 url_pdf: "papers/2024/WaylandTangChen_2024_EditorialLinguisticsBiomarkers_Frontiers.pdf"
 links:

@@ -10,7 +10,7 @@ authors:
 publication_types:
 - '2'
 abstract: ''
-featured: false
+featured: true
 publication: '*Rhythms of Speech and Language: Physiology, Cognition, Culture*'
 url_pdf: "papers/2026/Wayland_Tang_Sengupta_2026_AcquisitionRhythmic_CUP.pdf"
 ---
