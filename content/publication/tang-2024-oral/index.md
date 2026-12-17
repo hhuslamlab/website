@@ -21,5 +21,5 @@ links:
 - name: DOI
   url: https://doi.org/10.32714/ricl.12.02.04
 - name: supplementary material
-  url: https://doi.org/10.17605/OSF.IO/X9WHN
+  url: https://doi.org/10.17605/OSF.IO/4HGBW
 ---

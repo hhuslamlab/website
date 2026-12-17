@@ -14,5 +14,5 @@ publication: '*Proceedings of the 20th International Congress of Phonetic Scienc
 url_pdf: "papers/2023/NiederTang_2023_KriechNichtDaRein_ICPhS.pdf"
 links:
 - name: supplementary material
-  url: https://osf.io/acqp6/
+  url: https://doi.org/10.17605/OSF.IO/XAJVF
 ---
