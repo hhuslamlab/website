@@ -41,7 +41,7 @@ email: ""
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.  
 user_groups:
-- Members
+- Alumni
 ---
 
 Vittorio is a Master's student in Linguistics, with a special interest in computational linguistics and pragmatics. He is an active member of the SLaM Lab and he currently works as a Wissenschaftlicher Mitarbeiter for both the Linguistics department and the Anglistik department at Heinrich Heine University (HHU).He holds a Bachelor's degree in Cultural and Linguistic Mediation, and his Bachelor's thesis focused on the development of socio-pragmatic competence in Italian-speaking learners of German as a second language.

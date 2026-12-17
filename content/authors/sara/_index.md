@@ -39,6 +39,6 @@ email: ""
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.  
 user_groups:
-- Members
+- Alumni
 ---
 Sara is an MA student in the Department of Linguistics, focusing on computational linguistics. She is curious about the connection between language and technology, especially in areas such as natural language processing and deep learning. Currently, she works as a research assistant for Prof. Dr. Kevin Tang and Prof. Dr. Ruben van de Vijver and hopes to deepen her understanding of how linguistic knowledge can contribute to advancements in artificial intelligence.

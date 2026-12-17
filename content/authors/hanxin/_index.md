@@ -41,7 +41,7 @@ email: ""
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.  
 user_groups:
-- Members
+- Alumni
 ---
 
 Hanxin Xia is a master's student studying Linguistik at the HHU. He is specialized in computational linguistics also with great interest in generative syntax and comparative linguistics. Besides that, he is passionate about explanative code switching and data maintenance.

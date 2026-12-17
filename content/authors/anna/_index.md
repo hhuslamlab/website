@@ -48,7 +48,7 @@ email: ""
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Members
+- Alumni
 ---
 
 Anna is a Master's student in Linguistics with a special interest in computational linguistics and psycholinguistics. She completed her undergraduate studies in linguistics at Heinrich Heine University (HHU) in 2023 and is presently pursuing her Master's degree in linguistics.
