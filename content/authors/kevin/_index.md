@@ -35,6 +35,9 @@ social:
 - icon: github
   icon_pack: fab
   link: https://github.com/tang-kevin
+- icon: linkedin
+  icon_pack: fab
+  link: https://www.linkedin.com/in/kevintangcantab/
 - icon: portrait
   icon_pack: fas
   link: "https://kevintang.org"
