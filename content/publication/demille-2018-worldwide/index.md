@@ -17,10 +17,13 @@ authors:
 - Jan C Frijters
 - ' others'
 publication_types:
-- '9'
+- '2'
 abstract: ''
 featured: false
 publication: '*Proceedings of the National Academy of Sciences*'
 url_pdf: "papers/older_than_2020/DeMilleTangGruen_PNAS_2018_READ1.pdf"
+links:
+- name: DOI
+  url: https://doi.org/10.1073/pnas.1710472115
 ---
 

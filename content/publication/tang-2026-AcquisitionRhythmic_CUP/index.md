@@ -8,10 +8,13 @@ authors:
 - Kevin Tang
 - Rahul Sengupta
 publication_types:
-- '2'
+- '6'
 abstract: ''
 featured: false
 publication: '*Rhythms of Speech and Language: Physiology, Cognition, Culture*'
 url_pdf: "papers/2026/Wayland_Tang_Sengupta_2026_AcquisitionRhythmic_CUP.pdf"
+links:
+- name: DOI
+  url: https://doi.org/10.1017/9781009295888.047
 ---
 
