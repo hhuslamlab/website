@@ -15,5 +15,5 @@ publication: '*CAWL 2024 workshop at LREC-COLING 2024*'
 url_pdf: "papers/2024/MerchantTang_ParsText_CAWL_2024.pdf"
 links:
 - name: DOI
-  url: https://aclanthology.org/2024.cawl-1.1/
+  url: https://doi.org/10.63317/3x84otdmq2sv
 ---

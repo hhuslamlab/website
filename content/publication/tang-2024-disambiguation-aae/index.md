@@ -19,7 +19,7 @@ publication: 'Proceedings of the 2024 Joint International Conference on Computat
 url_pdf: "papers/2024/PrevilonRozetGowdaDyerTangMoeller_LeveragingDependencyAAELREC_2024.pdf"
 links:
 - name: DOI
-  url: https://aclanthology.org/2024.lrec-main.909/
+  url: https://doi.org/10.63317/4w6faq8ec8tz
 - name: supplementary material
   url: https://github.com/wilermine/CoLing-LREC-HabitualBe
 ---

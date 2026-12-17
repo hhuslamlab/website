@@ -19,5 +19,8 @@ abstract: 'Autonomous technology has the potential to greatly benefit personal t
 featured: false
 publication: '*SAE International*'
 url_pdf: "papers/2020/Razdanetal_2020_Unsettled_SAEReport.pdf"
+links:
+- name: DOI
+  url: https://doi.org/10.4271/epr2020025
 ---
 

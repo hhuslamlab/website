@@ -19,5 +19,7 @@ url_pdf: "papers/2023/JeongSchmitzKRamarao_et_al_SIGMORPHON2023_Preprint.pdf"
 links: 
 - name: supplementary material
   url: https://github.com/hhuslamlab/sigmorphon2023
+- name: DOI
+  url: https://doi.org/10.18653/v1/2023.sigmorphon-1.16
 ---
 

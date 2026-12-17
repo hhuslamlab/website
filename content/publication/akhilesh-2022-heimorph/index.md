@@ -17,5 +17,7 @@ url_pdf: "papers/2022/KakoluRamarao_etal_2022_Heimorph_SIGMORPHON19.pdf"
 links:
 - name: supplementary material
   url: https://github.com/sigmorphon/2022InflectionST
+- name: DOI
+  url: https://doi.org/10.18653/v1/2022.sigmorphon-1.24
 ---
 

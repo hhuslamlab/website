@@ -12,5 +12,8 @@ abstract: 'Self-supervised and supervised speech models are increasingly used to
 featured: true
 publication: '*Interspeech 2026*'
 url_pdf: "papers/2026/MojaradTang_2026_Probing_Interspeech.pdf" 
+links:
+- name: DOI
+  url: https://doi.org/10.21437/Interspeech.2026-808
 ---
 
