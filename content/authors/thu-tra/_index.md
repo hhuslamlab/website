@@ -30,7 +30,7 @@ social:
   link: "mailto:thngu153@hhu.de"  # For a direct email link, use "mailto:test@example.org".
 - icon: linkedin
   icon_pack: fab
-  link: www.linkedin.com/in/tranguyen44
+  link: https://www.linkedin.com/in/tranguyen44
 
 
 
