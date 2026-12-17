@@ -18,4 +18,6 @@ links:
 - name: DOI
   url: https://doi.org/10.48550/arXiv.2506.06888
   
+- name: supplementary material
+  url: https://doi.org/10.17605/OSF.IO/QN6A2
 ---

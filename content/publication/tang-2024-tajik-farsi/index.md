@@ -16,4 +16,6 @@ url_pdf: "papers/2024/MerchantTang_ParsText_CAWL_2024.pdf"
 links:
 - name: DOI
   url: https://doi.org/10.63317/3x84otdmq2sv
+- name: supplementary material
+  url: https://doi.org/10.17605/OSF.IO/37GZX
 ---

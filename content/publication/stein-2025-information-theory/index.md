@@ -18,4 +18,6 @@ links:
 - name: DOI
   url: https://doi.org/10.48550/arXiv.2506.09641
   
+- name: supplementary material
+  url: https://doi.org/10.5281/zenodo.15525666
 ---

@@ -25,5 +25,7 @@ url_pdf: "papers/older_than_2020/DeMilleTangGruen_PNAS_2018_READ1.pdf"
 links:
 - name: DOI
   url: https://doi.org/10.1073/pnas.1710472115
+- name: supplementary material
+  url: https://www.pnas.org/doi/suppl/10.1073/pnas.1710472115/suppl_file/pnas.1710472115.sapp.pdf
 ---
 

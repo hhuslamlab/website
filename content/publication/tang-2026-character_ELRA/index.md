@@ -16,5 +16,7 @@ url_pdf: "papers/2026/KakoluRamaraoTangBaerHenney_2026_character_ELRA.pdf"
 links:
 - name: DOI
   url: https://doi.org/10.63317/3ovkb8stpc2h
+- name: supplementary material
+  url: https://github.com/hhuslamlab/feature_informed_transformer_cmcl2026
 ---
 

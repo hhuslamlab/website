@@ -15,4 +15,6 @@ url_pdf: "papers/2026/SchneebergerTang_2026_FreiWild_NLP4PI.pdf"
 links:
 - name: DOI
   url: https://doi.org/10.18653/2026.nlp4pi-1.32
+- name: supplementary material
+  url: https://zenodo.org/records/22676753
 ---
