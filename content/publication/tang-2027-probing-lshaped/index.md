@@ -11,7 +11,7 @@ authors:
 publication_types:
 - '9'
 # TODO: add abstract
-featured: true
+featured: false
 publication: '*EACL 2027* (accepted)'
 url_pdf: "https://arxiv.org/pdf/2608.03452"
 ---
