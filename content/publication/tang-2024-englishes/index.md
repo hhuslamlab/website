@@ -16,7 +16,7 @@ publication_types:
 # TODO: add abstract
 featured: false
 publication: '*Journal of Participatory Medicine*'
-url_pdf: "https://jopm.jmir.org/2024/1/e57528/PDF"
+url_pdf: "papers/2024/DavisMartinCooksVilaroWHTangKrieger_2024_Englishes_JoPM.pdf"
 links:
 - name: DOI
   url:  https://doi.org/10.2196/57528

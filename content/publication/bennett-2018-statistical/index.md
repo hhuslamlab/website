@@ -13,5 +13,6 @@ publication_types:
 abstract: ''
 featured: false
 publication: '*Laboratory Phonology: Journal of the Association for Laboratory Phonology*'
+url_pdf: "papers/older_than_2020/BennettTangAjsivinac_2018_KaqchikelStopPerception_LABPHON.pdf"
 ---
 

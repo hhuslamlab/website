@@ -11,5 +11,5 @@ publication_types:
 # TODO: add abstract
 featured: false
 publication: '*Proceedings of the 19th International Congress of Phonetic Sciences (ICPhS 2019)*, Melbourne'
-url_pdf: "https://assta.org/proceedings/ICPhS2019/papers/ICPhS_1768.pdf"
+url_pdf: "papers/older_than_2020/TangBennett_2019_BootstrappingForcedAlignment_ICPhS.pdf"
 ---
