@@ -48,7 +48,7 @@ email: ""
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Members
+- Alumni
 ---
 
 Dmitry is Master's student of Comparative Studies at HHU with a strong interest in pragmatics, interaction, and construction grammar. His current work focuses on exploring the correlation between linguistic coherence and behavioural synchrony in collaborative dialogue, with the aim of advancing our understanding of real-time meaning-making in interactional contexts. 
