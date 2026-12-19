@@ -10,7 +10,7 @@ authors:
 superuser: true
 
 # Role/position
-role: Bachelor's student
+role: Bachelor's Student
 
 # Organizations/Affiliations
 organizations:

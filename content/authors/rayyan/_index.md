@@ -10,15 +10,21 @@ authors:
 superuser: true
 
 # Role/position
-role: 
+role: Master's Student
 
 # Organizations/Affiliations
 organizations:
+- name: University of Washington
+  url: ""
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
 
 interests:
+- Multilingual NLP for low-resource languages
+- Script and dialect variation
+- Persian (Farsi, Tajik, Dari) transliteration
+- Indic languages
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/widgets/#icons
@@ -27,7 +33,7 @@ interests:
 social:
 - icon: envelope
   icon_pack: fas
-  link: "mailto:rayyan.merchant@ufl.edu"  # For a direct email link, use "mailto:test@example.org".
+  link: "mailto:rayyan.merchant@gmail.com"  # For a direct email link, use "mailto:test@example.org".
 - icon: twitter
   icon_pack: fab
   link: https://twitter.com/rayyanmerchan
@@ -41,11 +47,14 @@ email: ""
   
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.  
+# Display order in the People section (lower comes first)
+weight: 6
+
 user_groups:
-- Alumni
+- Members
 ---
-Rayyan is a rising fifth-year undergraduate at the University of Florida, where he has been working with Dr. Tang for several years. He will be graduating in Fall 2023 with degrees in Computer Science and Linguistics. His current research projects focus on machine transliteration between two different Persian scripts, as well as computational analysis of Spanish dialectal variation.
+Rayyan is an MS student at the University of Washington, focusing on Natural Language Processing. His main interest is multilingual NLP for low-resource languages: building language technologies that work for people across the globe, whatever their native language. He currently focuses on languages with multiple standard and non-standard scripts and dialects, making sure that NLP systems can handle all forms of a given language.
 
-In a broader scope, Rayyan’s research interests revolve around the concept of NLP (and Computational Linguistics) for Social Good. This encompasses NLP tools and research that have a beneficial impact on society. 
+His work so far has centred on Persian (also known as Farsi, Tajik or Dari), through his research on Farsi-Tajik transliteration and his organising work for SilkRoadNLP, the first ACL-affiliated workshop to focus on the Iranic language family. He is now expanding his work to Indic languages such as Konkani, and has previously worked on Spanish dialects.
 
-Currently, Rayyan is in Düsseldorf, funded by the UF Center for Undergraduate Research, to continue working on his Honors Thesis in Linguistics focusing on Persian transliteration. You can read more about Rayyan’s research at his website, https://merchantrayyan.github.io/.
+Rayyan began working with Prof. Kevin Tang as an undergraduate at the University of Florida, where he completed degrees in Computer Science and Linguistics. You can read more about his research on [his website](https://merchantrayyan.github.io/).
