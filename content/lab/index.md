@@ -16,10 +16,9 @@ featured: true
 
 <img src="hhu_logo.jpg" alt="HHU logo" width="200"/>
 
-The **SLaM lab** has a spacious phonetics laboratory at its disposal. This space includes three rooms: a recording room, computer lab, and office. 
+The **SLaM lab** has a spacious phonetics laboratory at its disposal. This space includes three rooms: a recording room, computer lab, and office.
 
 The recording room features two sound-insulated booths with associated equipment for making high-quality audio recordings. This dual setup allows recordings of conversations between two speakers simultaneously, while windows between the booths facilitate natural interaction.
-We are particularly excited to be installing a state-of-the-art electromagnetic articulograph (EMA), the AG501 from Carstens Medizinelektronik GmbH (https://www.articulograph.de/). This system permits recording of articulatory data with a high degree of spacial and temporal precision.
 The computer lab includes a number of computers with software for phonetic analysis, and provides a space for teaching as well.
 
 <img src="lab1.jpg" alt="SLaM lab" width="600"/>
@@ -29,3 +28,38 @@ The computer lab includes a number of computers with software for phonetic analy
 <img src="lab3.jpg" alt="SLaM lab" width="600"/>
 
 <img src="lab4.jpg" alt="SLaM lab" width="600"/>
+
+## Equipment
+
+### Recording booths
+
+- **2 sound-attenuated booths**: Musikon Audio Box BA 2.2 (240 × 240 cm)
+- Sound-insulated cable port for running microphone and monitor cables into each booth
+- Quiet built-in ventilation fan, light and electrical socket in each booth
+- Non-metallic tables and chairs, and a monitor for stimulus display connected to the experimenter's computer
+
+### Microphones
+
+- **2 × Audio-Technica ATM75** headworn condenser microphones
+- **2 × Audio-Technica AT2035** table-mounted condenser microphones
+- **1 × Blue Yeti** USB microphone (for classes and meetings)
+
+### Audio interfaces and recorders
+
+- **1 × Focusrite Scarlett 2i2**: 2 XLR inputs with 48 V phantom power
+- **1 × Focusrite Scarlett 18i8**: 4 XLR inputs, for recording table and headset microphones in both booths at the same time
+- **1 × Zoom H4n Pro** portable recorder, which can also be used as a USB audio interface
+
+### Recording computers
+
+- 2 recording desktops (Intel Core i5, 32 GB RAM), running both Linux and Windows
+
+### Computer lab
+
+- **10 all-in-one PCs**: 2 of the newer generation with 32 GB RAM and 8 of the older generation with 16 GB RAM
+
+### Accessories
+
+- 2 headsets with built-in microphones, e.g. for video calls
+- 5 stands: 2 clamp-on arm microphone stands, 2 tabletop microphone stands and 1 tripod
+- XLR and USB cables, power strips and a headphone splitter
