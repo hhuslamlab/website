@@ -10,8 +10,7 @@ authors:
 superuser: true
 
 # Role/position
-# TODO: replace placeholder
-role: Lab Member
+role: Master's Student
 
 # Organizations/Affiliations
 organizations:
@@ -33,6 +32,9 @@ email: ""
 
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
+# Display order in the People section (lower comes first)
+weight: 4
+
 user_groups:
 - Members
 ---
