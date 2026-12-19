@@ -20,6 +20,8 @@ The **SLaM lab** has a spacious phonetics laboratory at its disposal. This space
 
 **Location:** Room 24.21.U1.022 (building 24.21, basement level U1), Heinrich Heine University Düsseldorf, Universitätsstraße 1, 40225 Düsseldorf. See the [HHU campus map](https://www.hhu.de/fileadmin/redaktion/Oeffentliche_Medien/Karten-Anfahrtplaene-HHU/Infocenter_Lage_und_Anreise/HHU_Campusplan.pdf) (building 24.21 is in grid square D10) or the [interactive campus explorer](https://cx.phil.hhu.de/rundgang).
 
+<img src="lab_location.png" alt="Campus map with building 24.21 (SLaM Lab, room 24.21.U1.022) circled" width="600"/>
+
 The recording room features two sound-insulated booths with associated equipment for making high-quality audio recordings. This dual setup allows recordings of conversations between two speakers simultaneously, while windows between the booths facilitate natural interaction.
 The computer lab includes a number of computers with software for phonetic analysis, and provides a space for teaching as well.
 
