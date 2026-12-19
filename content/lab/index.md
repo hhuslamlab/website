@@ -25,13 +25,7 @@ The **SLaM lab** has a spacious phonetics laboratory at its disposal. This space
 The recording room features two sound-insulated booths with associated equipment for making high-quality audio recordings. This dual setup allows recordings of conversations between two speakers simultaneously, while windows between the booths facilitate natural interaction.
 The computer lab includes a number of computers with software for phonetic analysis, and provides a space for teaching as well.
 
-{{< figure src="lab1.jpg" alt="SLaM lab" width="600" height="450" >}}
-
-{{< figure src="lab2.jpg" alt="SLaM lab" width="600" height="450" >}}
-
-{{< figure src="lab3.jpg" alt="SLaM lab" width="600" height="800" >}}
-
-{{< figure src="lab4.jpg" alt="SLaM lab" width="600" height="800" >}}
+{{< figure src="lab_photos.jpg" alt="The SLaM lab: recording booths and experimenter workstations" width="600" height="450" >}}
 
 ## Equipment
 
