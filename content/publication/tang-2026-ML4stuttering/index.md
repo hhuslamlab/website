@@ -7,7 +7,7 @@ authors:
 - Liam Barrett
 - Kevin Tang
 publication_types:
-- '9'
+- '6'
 abstract: 'Machine learning (ML) and artificial intelligence applications in speech analysis have advanced significantly in recent years, warranting dedicated examination in the context of stuttering research. This chapter explores the emerging field of ML applications to stuttered speech, addressing its growing importance within stuttering studies and its potential to enhance both research methodologies and clinical interventions.
 
 Previously, stuttering research has primarily relied on human expertise for the identification and classification of disfluencies. The integration of ML techniques offers the potential for more objective, consistent, and scalable methods of analysis. While existing literature has extensively covered the identification and sub-classification of stutters from audio signals using ML this chapter aims to elucidate the current challenges and potential solutions within this interdisciplinary domain of ML and stuttering research.
@@ -18,5 +18,8 @@ This chapter will examine these roadblocks, proposing potential solutions and di
 featured: true
 publication: '*The Routledge International Handbook of Stuttering*'
 url_pdf: "https://doi.org/10.4324/9781003413851-22"
+links:
+- name: DOI
+  url: https://doi.org/10.4324/9781003413851-22
 ---
 
